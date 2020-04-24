@@ -14,7 +14,8 @@
 - CSS flexbox : https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
 ## Exercice
-HTML : https://www.w3schools.com/html/html_exercises.asp
-HTML : https://www.sololearn.com/Course/HTML/
-CSS: https://www.sololearn.com/Course/CSS/
-JS (pour plus tard) : https://www.codewars.com/collections/training-js-series-for-javascript-beginner-myjinxin2015
+- HTML : https://www.w3schools.com/html/html_exercises.asp
+- HTML : https://www.sololearn.com/Course/HTML/
+- CSS: https://www.sololearn.com/Course/CSS/
+- JS (pour plus tard) : https://www.codewars.com/collections/training-js-series-for-javascript-beginner-myjinxin2015
+
