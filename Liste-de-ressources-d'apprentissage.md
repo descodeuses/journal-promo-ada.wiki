@@ -16,6 +16,7 @@
 
 - CSS flexbox : https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 - JavaScript [htmldom.dev](https://htmldom.dev/), ce site montre comment faire certaines chose assez classique en pure JavaScript (dit VanialliaJS), sans jQuery.
+- CSS, Article à propos des [view port en CSS](https://ishadeed.com/article/viewport-units/) (en anglais)
 
 ## Exercices
 
