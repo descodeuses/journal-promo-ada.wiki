@@ -1,6 +1,7 @@
 
 ## Quelques cours avec (ou pas) des exercices
 
+- https://launchschool.com/books
 - [FreeCodeCamp](https://www.freecodecamp.org/) en anglais, parcours de développement web et data visualisation. JavaScript, HTML, CSS, ...
 - [OpenClassRoom](https://openclassrooms.com/) en français, plusieurs cours gratuit sur divers sujets.
 - [GrafikArt](https://www.grafikart.fr/)
